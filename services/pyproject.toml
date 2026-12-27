@@ -5,7 +5,7 @@ description = "DRF API template with necessary configurations for a production e
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "django>=5.2,<6.0",
+    "django>=6.1,<6.2",
     "djangorestframework==3.16.1",
     "django-cors-headers==4.7.0",
     "django-allauth==65.13.1",
